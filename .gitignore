@@ -1,0 +1,10 @@
+node_modules
+.next
+.env
+.env.local
+.env*.local
+.data/
+*.mp4
+.specstory/
+tsconfig.tsbuildinfo
+.vscode/
